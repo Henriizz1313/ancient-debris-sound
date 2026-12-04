@@ -65,7 +65,7 @@ public class SoundMenuScreen extends Screen {
     private void preview(String id) {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null || mc.player == null) return;
-        SoundEvent event = BuiltInRegistries.SOUND_EVENT.getOptional(ResourceLocation.parse(id))
+        SoundEvent event = BuiltInRegistries.SOUND_EVENT.getOptional(Identifier.parse(id))
             .orElse(null);
         if (event != null) {
             mc.level.playLocalSound(mc.player.blockPosition(), event, SoundSource.PLAYERS,
