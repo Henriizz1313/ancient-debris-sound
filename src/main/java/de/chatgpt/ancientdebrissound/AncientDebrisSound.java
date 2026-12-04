@@ -19,7 +19,7 @@ public class AncientDebrisSound implements ModInitializer {
             if (!world.isClientSide() && state.is(Blocks.ANCIENT_DEBRIS)) {
                 SoundConfig.load();
                 SoundEvent event = BuiltInRegistries.SOUND_EVENT
-                    .getOptional(ResourceLocation.parse(SoundConfig.sound))
+                    .getOptional(Identifier.parse(SoundConfig.sound))
                     .orElse(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE);
                 world.playSound(null, pos, event, SoundSource.PLAYERS, SoundConfig.volume, 1.0F);
             }
