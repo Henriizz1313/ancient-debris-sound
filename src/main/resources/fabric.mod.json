@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ancient_debris_sound",
+  "version": "${version}",
+  "name": "Ancient Debris Sound",
+  "description": "Plays a configurable sound when Ancient Debris is successfully mined.",
+  "authors": [
+    "ChatGPT"
+  ],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.chatgpt.ancientdebrissound.AncientDebrisSound"
+    ],
+    "client": [
+      "de.chatgpt.ancientdebrissound.AncientDebrisSoundClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
